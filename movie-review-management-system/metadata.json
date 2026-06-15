@@ -1,0 +1,6 @@
+{
+  "name": "Movie Review Management System",
+  "description": "A complete, submission-ready Movie Review Management System featuring a pure Node.js REST API with the built-in HTTP module, fs persistence, and a responsive vanilla JavaScript frontend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

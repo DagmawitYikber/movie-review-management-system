@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "genre": "Sci-Fi",
+    "year": 2010,
+    "rating": 9,
+    "review": "A gorgeous brain-bending puzzle of a movie. Nolan at his pure, original best. The dream structures and emotional core hold up exceptionally well."
+  },
+  {
+    "id": 2,
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "year": 2008,
+    "rating": 10,
+    "review": "Absolute masterpiece. Heath Ledger gives one of the greatest cinematic performances of all time. Gripping, dark, and perfectly paced."
+  },
+  {
+    "id": 3,
+    "title": "Spirited Away",
+    "genre": "Animation",
+    "year": 2001,
+    "rating": 10,
+    "review": "A whimsical, breathtaking, and deeply emotional journey. Studio Ghibli's hand-drawn animation is lush, magical, and unforgettable."
+  },
+  {
+    "id": 4,
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "year": 2014,
+    "rating": 8,
+    "review": "An ambitious and visually spectacular odyssey. Hans Zimmer's pipe-organ score elevates the emotional stakes of space and time dilation."
+  },
+  {
+    "id": 5,
+    "title": "The Matrix",
+    "genre": "Sci-Fi",
+    "year": 1994,
+    "rating": 10,
+    "review": "The Matrix is a revolutionary sci-fi masterpiece with stunning action, groundbreaking visual effects, and deep philosophical ideas. Its engaging story and memorable characters have made it one of the greatest science-fiction films of all time."
+  }
+]
